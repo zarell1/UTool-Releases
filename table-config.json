@@ -1,11 +1,11 @@
 {
-  "configVersion": "2026.12.22-0255",
-  "updatedAt": "2026-12-22T02:55:00Z",
+  "configVersion": "2026.12.22-0345",
+  "updatedAt": "2026-12-22T00:45:31Z",
   "spreadsheetId": "",
   "dayReport": {
     "curatorRoleId": "1273038671997698122",
     "rewardMinPoints": 100,
-    "discordIdsSheet": "_discord_ids"
+    "discordIdsSheet": "_discord_ids (bot)"
   },
   "workPlan": {
     "reportRoleIds": [
@@ -755,5 +755,5 @@
       "targets": []
     }
   },
-  "signature": "+907ht7Wwbum3q2uNC75X+vJFPcia/Xa+mTvTH6QnvqG13uHTs0DIgOavfhW1n5xUklgcbfXPgMmszQCfp3kAg=="
+  "signature": "qYKgcqDdGy8NgWLgmrom8kCoiT6897WutPKoagXgghCci+L8coguSq27wSPmYAR3zg4iA8MRNpitfgjKtPHHBw=="
 }
